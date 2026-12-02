@@ -27,23 +27,6 @@ header {
     border-bottom: 4px solid var(--primary-color);
 }
 
-footer {
-    background-color: var(--text-color);
-    color: var(--surface-color);
-    text-align: center;
-    padding: 1rem;
-    font-size: 0.9rem;
-}
-
-footer p {
-    margin: 0.4rem 0;
-}
-
-footer p:last-child {
-    color: #B9CDEC;
-    font-size: 0.8rem;
-}
-
 main {
     max-width: 600px;
     margin: 1.5rem auto;
@@ -58,15 +41,20 @@ form {
     border-radius: 8px;
 }
 
-form>label,
+form > label,
 legend {
     font-weight: bold;
+    padding: 0;
 }
 
-form>label {
+form > label {
     display: block;
     margin-top: 1.2rem;
     margin-bottom: 0.5rem;
+}
+
+form > label:first-child {
+    margin-top: 0;
 }
 
 select,
@@ -89,12 +77,8 @@ textarea {
 fieldset {
     border: none;
     padding: 0;
-    margin: 1.5rem 0;
-}
-
-label[for^="rating"] {
-    color: var(--primary-color);
-    font-size: 1.2rem;
+    margin: 1.2rem 0;
+    min-width: 0;
 }
 
 input[type="radio"],
@@ -103,8 +87,8 @@ input[type="checkbox"] {
 }
 
 .rating {
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 0.25rem;
 }
 
@@ -112,15 +96,21 @@ input[type="checkbox"] {
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
     gap: 0.5rem;
 }
 
 .rating label {
-    font-size: clamp(0.8rem, 3vw, 1.2rem);
+    color: var(--primary-color);
+    font-size: 1rem;
+    line-height: 1.5;
+    text-align: center;
     white-space: nowrap;
 }
 
 .rating input {
+    width: 18px;
+    height: 18px;
     margin: 0;
 }
 
@@ -128,7 +118,7 @@ input[type="checkbox"] {
     display: flex;
     align-items: center;
     gap: 0.75rem;
-    min-height: 44px;
+    min-height: 36px;
 }
 
 .features input {
@@ -140,6 +130,7 @@ input[type="checkbox"] {
 .features p {
     font-size: 0.9rem;
     font-style: italic;
+    margin: 0.5rem 0;
 }
 
 input[type="submit"] {
@@ -191,8 +182,31 @@ input[type="submit"]:hover {
     font-weight: bold;
 }
 
+footer {
+    background-color: var(--text-color);
+    color: var(--surface-color);
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+    flex-shrink: 0;
+}
+
+footer p {
+    margin: 0.4rem 0;
+}
+
+footer p:last-child {
+    color: #B9CDEC;
+    font-size: 0.8rem;
+}
+
 @media screen and (max-width: 480px) {
-    main {
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    main:not(.confirmation) {
+        margin: 0.5rem auto;
         padding: 0.5rem;
     }
 
@@ -200,7 +214,19 @@ input[type="submit"]:hover {
         padding: 1rem;
     }
 
-    header h1 {
-        font-size: 1.6rem;
+    .rating {
+        gap: 0.15rem;
+    }
+
+    .rating label {
+        font-size: 0.75rem;
+    }
+
+    .rating div {
+        gap: 0.4rem;
+    }
+
+    .features label {
+        min-height: 44px;
     }
 }

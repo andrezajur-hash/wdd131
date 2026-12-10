@@ -1,0 +1,233 @@
+const currentyear = document.querySelector("#currentyear");
+currentyear.textContent = new Date().getFullYear();
+
+const lastModified = document.querySelector("#lastModified");
+lastModified.textContent = `Last Modification: ${document.lastModified}`;
+
+
+const menu = document.querySelector("#menu");
+const navigation = document.querySelector("#navigation");
+
+menu.addEventListener("click", () => {
+    navigation.classList.toggle("open");
+
+    const isOpen = navigation.classList.contains("open");
+
+    menu.setAttribute("aria-expanded", isOpen);
+});
+
+const places = [
+    {
+        name: "Parque Lage",
+        region: "south",
+        period: "morning",
+        interest: "culture",
+        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Courtyard_and_pool_of_the_Pal%C3%A1cio_do_Parque_Lage_below_Corcovado%2C_Rio_de_Janeiro.jpg/330px-Courtyard_and_pool_of_the_Pal%C3%A1cio_do_Parque_Lage_below_Corcovado%2C_Rio_de_Janeiro.jpg",
+        description: "Explore historic architecture and gardens at the foot of Corcovado."
+    },
+    {
+        name: "Jardim Botânico",
+        region: "south",
+        period: "morning",
+        interest: "nature",
+        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Imperial_palm_trees.JPG/330px-Imperial_palm_trees.JPG",
+        description: "Walk among tropical plants and impressive imperial palm trees."
+    },
+    {
+        name: "Arpoador",
+        region: "south",
+        period: "afternoon",
+        interest: "beaches",
+        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/P%C3%B4r-do-sol_no_Arpoador.JPG/330px-P%C3%B4r-do-sol_no_Arpoador.JPG",
+        description: "Enjoy the ocean breeze and watch the sunset from the rocks."
+    },
+    {
+        name: "Copacabana",
+        region: "south",
+        period: "morning",
+        interest: "sports",
+        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Cal%C3%A7ad%C3%A3o_de_Copacabana.JPG/330px-Cal%C3%A7ad%C3%A3o_de_Copacabana.JPG",
+        description: "Walk or cycle along the iconic black-and-white beachfront promenade."
+    },
+    {
+        name: "Mureta da Urca",
+        region: "south",
+        period: "evening",
+        interest: "food",
+        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Mureta_da_Urca%2C_Rio_de_Janeiro.jpg/330px-Mureta_da_Urca%2C_Rio_de_Janeiro.jpg",
+        description: "Enjoy local snacks while admiring Guanabara Bay."
+    },
+    {
+        name: "Confeitaria Colombo",
+        region: "downtown",
+        period: "afternoon",
+        interest: "food",
+        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Confeitaria_Colombo_by_Diego_Baravelli.jpg/330px-Confeitaria_Colombo_by_Diego_Baravelli.jpg",
+        description: "Discover traditional pastries in an elegant historic setting."
+    },
+    {
+        name: "Real Gabinete Português de Leitura",
+        region: "downtown",
+        period: "morning",
+        interest: "culture",
+        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Interior_do_Real_Gabinete_Portugu%C3%AAs_de_Leitura.jpg/330px-Interior_do_Real_Gabinete_Portugu%C3%AAs_de_Leitura.jpg",
+        description: "Admire the architecture and remarkable collection of books."
+    },
+    {
+        name: "Boulevard Olímpico",
+        region: "downtown",
+        period: "afternoon",
+        interest: "history",
+        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Boulevard_Ol%C3%ADmpico.jpg/330px-Boulevard_Ol%C3%ADmpico.jpg",
+        description: "Explore Rio's historic waterfront, public art, and cultural attractions."
+    },
+    {
+        name: "Quinta da Boa Vista",
+        region: "north",
+        period: "morning",
+        interest: "nature",
+        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Quinta_da_Boa_Vista%2C_Rio_de_Janeiro.jpg/330px-Quinta_da_Boa_Vista%2C_Rio_de_Janeiro.jpg",
+        description: "Relax among gardens, lakes, and historic landscapes."
+    },
+    {
+        name: "Parque Madureira",
+        region: "north",
+        period: "afternoon",
+        interest: "sports",
+        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Parque_Madureira.JPG/330px-Parque_Madureira.JPG",
+        description: "Enjoy outdoor activities and recreational spaces."
+    },
+    {
+        name: "Prainha",
+        region: "west",
+        period: "full-day",
+        interest: "beaches",
+        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Prainha%2C_Rio_de_Janeiro%2C_RJ%2C_Brazil.jpg/330px-Prainha%2C_Rio_de_Janeiro%2C_RJ%2C_Brazil.jpg",
+        description: "Discover a beach surrounded by mountains and Atlantic Forest."
+    },
+    {
+        name: "Pedra de Guaratiba",
+        region: "west",
+        period: "afternoon",
+        interest: "food",
+        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Melhor_por_do_Sol_Rio_de_Janeiro.jpg/330px-Melhor_por_do_Sol_Rio_de_Janeiro.jpg",
+        description: "Discover local seafood and peaceful waterfront scenery."
+    },
+    {
+        name: "Aterro do Flamengo",
+        region: "south",
+        period: "morning",
+        interest: "sports",
+        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Aterro_do_Flamengo%2C_Rio_de_Janeiro%2C_Brasil.jpg/330px-Aterro_do_Flamengo%2C_Rio_de_Janeiro%2C_Brasil.jpg",
+        description: "Walk, cycle, and enjoy the open green spaces overlooking the bay."
+    },
+    {
+        name: "Christ the Redeemer",
+        region: "south",
+        period: "morning",
+        interest: "culture",
+        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Christ_the_Redeemer-%28Corcovado%29_front_view.jpg/330px-Christ_the_Redeemer-%28Corcovado%29_front_view.jpg",
+        description: "Experience panoramic views from one of Rio's most famous landmarks."
+    },
+    {
+        name: "Ipanema Beach",
+        region: "south",
+        period: "afternoon",
+        interest: "beaches",
+        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Ipanema_e_o_Morro_Dois_Irm%C3%A3os.JPG/330px-Ipanema_e_o_Morro_Dois_Irm%C3%A3os.JPG",
+        description: "Enjoy the beach and the beautiful view of Dois Irmãos mountain."
+    }
+];
+
+const placesContainer = document.querySelector("#places");
+
+const favorites = JSON.parse(localStorage.getItem("rioFavorites")) || [];
+
+function displayPlaces(placesList) {
+    placesContainer.innerHTML = "";
+
+    placesList.forEach(place => {
+        let favoriteText = `♡ Save favorite`;
+        let favoriteClass = `favorite`;
+
+        if (favorites.indexOf(place.name) !== -1) {
+            favoriteText = `♥ Saved`;
+            favoriteClass = `favorite saved`;
+        }
+
+        placesContainer.innerHTML += `
+                    <section class="place-card">
+                <div class="place-image">
+                    <img src="${place.image}" alt="${place.name}" loading="lazy">
+                </div>
+                <h2>${place.name}</h2>
+                <p>${place.description}</p>
+                <button class="${favoriteClass}" value="${place.name}">
+                    ${favoriteText}
+                </button>
+            </section>
+        `;
+    });
+
+    const favoriteButtons = document.querySelectorAll(".favorite");
+
+    favoriteButtons.forEach(button => {
+        button.addEventListener("click", () => {
+            toggleFavorite(button.value);
+        });
+    });
+}
+
+if (placesContainer) {
+    displayPlaces(places);
+}
+
+const region = document.querySelector("#region");
+const period = document.querySelector("#period");
+const interest = document.querySelector("#interest");
+
+function filterPlaces() {
+    let filteredPlaces = places;
+
+    if (region.value !== "all") {
+        filteredPlaces = filteredPlaces.filter(place =>
+            place.region === region.value);
+    }
+
+    if (period.value !== "all") {
+        filteredPlaces = filteredPlaces.filter(place =>
+            place.period === period.value);
+    }
+
+    if (interest.value !== "all") {
+        filteredPlaces = filteredPlaces.filter(place =>
+            place.interest === interest.value);
+    }
+
+    displayPlaces(filteredPlaces);
+
+    if (filteredPlaces.length === 0) {
+        placesContainer.innerHTML = `<p>No places match your selection.</p>`;
+    }
+}
+
+if (placesContainer) {
+    region.addEventListener("change", filterPlaces);
+    period.addEventListener("change", filterPlaces);
+    interest.addEventListener("change", filterPlaces);
+}
+
+function toggleFavorite(placeName) {
+    const index = favorites.indexOf(placeName);
+
+    if (index === -1) {
+        favorites.push(placeName);
+    } else {
+        favorites.splice(index, 1);
+    }
+
+    localStorage.setItem("rioFavorites", JSON.stringify(favorites));
+
+    filterPlaces();
+}
+

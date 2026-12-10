@@ -1,0 +1,379 @@
+:root {
+    --white: #FFFFFF;
+    --red: #A04C5B;
+    --blue: #203B4B;
+    --gold: #D9A441;
+    --green: #A6B8AD;
+
+    --heading-font: "Cormorant Garamond", serif;
+    --body-font: "DM Sans", sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--white);
+    color: var(--blue);
+    font-family: var(--body-font);
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: var(--heading-font);
+    color: var(--blue);
+    font-weight: 600;
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1.5rem;
+    border-bottom: 4px solid var(--gold);
+}
+
+.site-name {
+    flex: 1;
+    font-family: var(--heading-font);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--blue);
+    text-decoration: none;
+}
+
+#menu {
+    background-color: var(--white);
+    color: var(--blue);
+    border: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+nav {
+    display: none;
+    width: 100%;
+}
+
+nav.open {
+    display: flex;
+    flex-direction: column;
+}
+
+nav a {
+    color: var(--blue);
+    text-decoration: none;
+    padding: 0.75rem;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    color: var(--red);
+    text-decoration: underline;
+}
+
+.home-page {
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+}
+
+.home-page main {
+    display: grid;
+}
+
+.hero {
+    min-height: 65vh;
+    background-color: var(--blue);
+    background-image: linear-gradient(
+        rgba(32, 59, 75, 0.25),
+        rgba(32, 59, 75, 0.25)
+    ), url("../images/hero.webp");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    text-align: left;
+    padding: 2rem 8%;
+}
+
+.hero h1 {
+    color: var(--white);
+    font-size: 3rem;
+    font-weight: 500;
+    font-style: italic;
+    line-height: 1.2;
+    margin: 0 0 1.5rem;
+    text-shadow: 0 2px 6px rgba(32, 59, 75, 0.8);
+}
+
+.button {
+    background-color: var(--blue);
+    color: var(--white);
+    padding: 0.8rem 2.5rem;
+    text-decoration: none;
+    font-weight: 500;
+    border-radius: 4px;
+    transition: background-color 0.4s ease;
+}
+
+.button:hover {
+    background-color: var(--white);
+    color: var(--blue);
+}
+
+.explore {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 4rem;
+}
+
+.explore h1 {
+    font-size: 3.5rem;
+    font-weight: 500;
+    text-align: center;
+    margin: 0 0 2rem;
+}
+
+.filters {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.filters label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 0.4rem;
+}
+
+.filters select {
+    width: 100%;
+    padding: 0.8rem;
+    background-color: var(--white);
+    color: var(--blue);
+    border: 1px solid var(--blue);
+    border-radius: 4px;
+    font-family: var(--body-font);
+    font-size: 1rem;
+}
+
+.filters select:hover {
+    background-color: var(--green);
+}
+
+#places {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3.5rem 2rem;
+}
+
+.place-card {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.place-image {
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.place-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    transition: transform 1.2s ease;
+}
+
+.place-image:hover img {
+    transform: scale(1.08);
+}
+
+.place-card h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    line-height: 1.2;
+    margin: 1rem 0 0.5rem;
+}
+
+.place-card p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin: 0 0 1rem;
+}
+
+.favorite {
+    align-self: flex-start;
+    background-color: transparent;
+    color: var(--blue);
+    border: none;
+    font-family: var(--body-font);
+    font-size: 0.9rem;
+    padding: 0.5rem 0;
+    margin-top: auto;
+    cursor: pointer;
+}
+
+.favorite:hover,
+.favorite.saved {
+    color: var(--red);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .place-card img {
+        transition: none;
+    }
+
+    .place-image:hover img {
+        transform: none;
+    }
+}
+
+footer {
+    background-color: var(--red);
+    color: var(--white);
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+    border-top: 4px solid var(--gold);
+}
+
+footer p {
+    margin: 0;
+}
+
+footer a {
+    color: var(--white);
+}
+
+.newsletter {
+    display: grid;
+    grid-template-columns: 1fr;
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+    gap: 2rem;
+}
+
+.newsletter-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.newsletter-content {
+    padding: 1rem 0;
+    align-self: center;
+}
+
+.newsletter-content h1 {
+    color: var(--blue);
+    font-size: 3.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+    margin: 0 0 1rem;
+}
+
+#newsletter-form {
+    display: grid;
+    gap: 0.8rem;
+    margin-top: 2rem;
+}
+
+#newsletter-form label {
+    font-weight: 500;
+}
+
+#newsletter-form input {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid var(--blue);
+    border-radius: 6px;
+    font-family: var(--body-font);
+    font-size: 1rem;
+}
+
+#newsletter-form button {
+    background-color: var(--green);
+    color: var(--blue);
+    border: none;
+    border-radius: 6px;
+    padding: 1rem;
+    margin-top: 1rem;
+    font-family: var(--body-font);
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+#newsletter-form button:hover {
+    background-color: var(--blue);
+    color: var(--white);
+}
+
+.thank-you {
+    text-align: center;
+    align-content: center;
+    padding: 3rem 1.5rem;
+}
+
+.thank-you h1 {
+    color: var(--blue);
+    font-size: 3rem;
+    font-weight: 500;
+}
+
+.thank-you .button {
+    display: inline-block;
+    margin-top: 2rem;
+}
+
+
+
+
+@media (min-width: 768px) {
+    #menu {
+        display: none;
+    }
+
+    nav,
+    nav.open {
+        display: flex;
+        flex-direction: row;
+        width: auto;
+    }
+
+    .hero h1 {
+        font-size: 4.5rem;
+    }
+
+    .filters,
+    #places {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+         .newsletter {
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+    }
+
+    .newsletter-image {
+        aspect-ratio: 3 / 4;
+    }
+
+    .newsletter-content {
+        padding: 2rem;
+    }
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore Rio de Janeiro and find places to visit by region, time of day, and personal interests.">
+    <meta name="author" content="Andreza Santana">
+
+    <title>Explore Rio | The Marvelous City</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/project.css">  
+    <script src="scripts/project.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <a class="site-name" href="index.html">
+            Rio de Janeiro: The Marvelous City
+        </a>
+
+        <button id="menu" aria-label="Toggle navigation"
+            aria-expanded="false">☰</button>
+
+        <nav id="navigation">
+            <a href="index.html">Home</a>
+            <a href="explore.html" aria-current="page">Explore Rio</a>
+            <a href="newsletter.html">Newsletter</a>
+        </nav>
+    </header>
+
+    <main class="explore">
+        <h1>Explore Rio</h1>
+
+        <div class="filters">
+            <div>
+                <label for="region">Region</label>
+                <select id="region">
+                    <option value="all">All regions</option>
+                    <option value="south">South Zone</option>
+                    <option value="downtown">Downtown</option>
+                    <option value="north">North Zone</option>
+                    <option value="west">West Zone</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="period">Time of day</label>
+                <select id="period">
+                    <option value="all">Any time</option>
+                    <option value="morning">Morning</option>
+                    <option value="afternoon">Afternoon</option>
+                    <option value="evening">Evening</option>
+                    <option value="full-day">Full day</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="interest">Interest</label>
+                <select id="interest">
+                    <option value="all">All interests</option>
+                    <option value="nature">Nature</option>
+                    <option value="beaches">Beaches</option>
+                    <option value="culture">Culture</option>
+                    <option value="history">History</option>
+                    <option value="food">Food</option>
+                    <option value="sports">Sports</option>
+                </select>
+            </div>
+        </div>
+
+        <div id="places"></div>
+    </main>
+
+    <footer>
+    <p>&copy; <span id="currentyear"></span> Andreza Santana | Brazil</p>
+    <p id="lastModified"></p>
+    <p><a href="references.html">References</a></p>
+</footer>
+</body>
+
+</html>

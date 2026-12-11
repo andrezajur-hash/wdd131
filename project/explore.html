@@ -23,11 +23,11 @@
 <body>
     <header>
         <a class="site-name" href="index.html">
-            Rio de Janeiro: The Marvelous City
+            <span class="brand-name">Rio de Janeiro</span>
+            <span class="brand-tagline">The Marvelous City</span>
         </a>
 
-        <button id="menu" aria-label="Toggle navigation"
-            aria-expanded="false">☰</button>
+        <button id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
 
         <nav id="navigation">
             <a href="index.html">Home</a>
@@ -37,7 +37,11 @@
     </header>
 
     <main class="explore">
-        <h1>Explore Rio</h1>
+        <h1>Explore Rio <span>your way.</span></h1>
+
+        <p class="explore-intro">
+            Find the places and experiences that match your interests, mood, and pace.
+        </p>
 
         <div class="filters">
             <div>
@@ -64,7 +68,7 @@
                 </select>
             </div>
 
-            <div>
+                        <div>
                 <label for="pace">Pace</label>
                 <select id="pace">
                     <option value="all">Any pace</option>
@@ -73,16 +77,21 @@
                     <option value="active">Active</option>
                 </select>
             </div>
+
+            <label class="favorites-filter">
+                <input type="checkbox" id="showFavorites">
+                Show my favorites
+            </label>
         </div>
 
         <div id="places"></div>
     </main>
 
     <footer>
-    <p>&copy; <span id="currentyear"></span> Andreza Santana | Brazil</p>
-    <p id="lastModified"></p>
-    <p><a href="references.html">References</a></p>
-</footer>
+        <p>&copy; <span id="currentyear"></span> Andreza Santana | Brazil</p>
+        <p id="lastModified"></p>
+        <p><a href="references.html">References</a></p>
+    </footer>
 </body>
 
 </html>

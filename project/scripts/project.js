@@ -1,4 +1,4 @@
-const currentyear = document.querySelector("#currentyear");
+﻿const currentyear = document.querySelector("#currentyear");
 if (currentyear) {
     currentyear.textContent = new Date().getFullYear();
 }
@@ -24,7 +24,7 @@ const places = [
         name: "Parque Lage",
         region: "south",
         pace: ["relaxed"],
-        interest: ["culture", "nature"],
+        interest: ["culture", "nature", "history"],
         image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Courtyard_and_pool_of_the_Pal%C3%A1cio_do_Parque_Lage_below_Corcovado%2C_Rio_de_Janeiro.jpg/330px-Courtyard_and_pool_of_the_Pal%C3%A1cio_do_Parque_Lage_below_Corcovado%2C_Rio_de_Janeiro.jpg",
         description: "Explore historic architecture and gardens at the foot of Corcovado."
     },
@@ -40,7 +40,7 @@ const places = [
         name: "Arpoador",
         region: "south",
         pace: ["relaxed", "lively"],
-        interest: ["nature"],
+        interest: ["nature", "beaches"],
         image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/P%C3%B4r-do-sol_no_Arpoador.JPG/330px-P%C3%B4r-do-sol_no_Arpoador.JPG",
         description: "Enjoy the ocean breeze and watch the sunset from the rocks."
     },
@@ -48,7 +48,7 @@ const places = [
         name: "Copacabana",
         region: "south",
         pace: ["relaxed", "lively", "active"],
-        interest: ["nature", "sports"],
+        interest: ["nature", "sports", "beaches"],
         image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Cal%C3%A7ad%C3%A3o_de_Copacabana.JPG/330px-Cal%C3%A7ad%C3%A3o_de_Copacabana.JPG",
         description: "Walk or cycle along the iconic black-and-white beachfront promenade."
     },
@@ -64,7 +64,7 @@ const places = [
         name: "Confeitaria Colombo",
         region: "downtown",
         pace: ["relaxed", "lively"],
-        interest: ["food", "culture"],
+        interest: ["food", "culture", "history"],
         image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Confeitaria_Colombo_by_Diego_Baravelli.jpg/330px-Confeitaria_Colombo_by_Diego_Baravelli.jpg",
         description: "Discover traditional pastries in an elegant historic setting."
     },
@@ -72,7 +72,7 @@ const places = [
         name: "Real Gabinete Português de Leitura",
         region: "downtown",
         pace: ["relaxed"],
-        interest: ["culture"],
+        interest: ["culture", "history"],
         image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Interior_do_Real_Gabinete_Portugu%C3%AAs_de_Leitura.jpg/330px-Interior_do_Real_Gabinete_Portugu%C3%AAs_de_Leitura.jpg",
         description: "Admire the architecture and remarkable collection of books."
     },
@@ -80,7 +80,7 @@ const places = [
         name: "Boulevard Olímpico",
         region: "downtown",
         pace: ["lively", "active", "relaxed"],
-        interest: ["culture", "sports"],
+        interest: ["culture", "sports", "history"],
         image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Boulevard_Ol%C3%ADmpico.jpg/330px-Boulevard_Ol%C3%ADmpico.jpg",
         description: "Explore Rio's historic waterfront, public art, and cultural attractions."
     },
@@ -88,7 +88,7 @@ const places = [
         name: "Quinta da Boa Vista",
         region: "north",
         pace: ["relaxed", "active"],
-        interest: ["nature", "culture", "sports"],
+        interest: ["nature", "culture", "sports", "history"],
         image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Quinta_da_Boa_Vista_03.jpg/330px-Quinta_da_Boa_Vista_03.jpg",
         description: "Relax among gardens, lakes, and historic landscapes."
     },
@@ -104,7 +104,7 @@ const places = [
         name: "Prainha",
         region: "west",
         pace: ["relaxed", "active"],
-        interest: ["nature", "sports"],
+        interest: ["nature", "sports", "beaches"],
         image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Prainha%2C_Rio_de_Janeiro%2C_RJ%2C_Brazil.jpg/330px-Prainha%2C_Rio_de_Janeiro%2C_RJ%2C_Brazil.jpg",
         description: "Discover a beach surrounded by mountains and Atlantic Forest."
     },
@@ -128,7 +128,7 @@ const places = [
         name: "Christ the Redeemer",
         region: "south",
         pace: ["relaxed", "lively"],
-        interest: ["culture"],
+        interest: ["culture", "history"],
         image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Christ_the_Redeemer-%28Corcovado%29_front_view.jpg/330px-Christ_the_Redeemer-%28Corcovado%29_front_view.jpg",
         description: "Experience panoramic views from one of Rio's most famous landmarks."
     },
@@ -136,7 +136,7 @@ const places = [
         name: "Ipanema Beach",
         region: "south",
         pace: ["relaxed", "lively", "active"],
-        interest: ["nature", "sports"],
+        interest: ["nature", "sports", "beaches"],
         image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Ipanema_e_o_Morro_Dois_Irm%C3%A3os.JPG/330px-Ipanema_e_o_Morro_Dois_Irm%C3%A3os.JPG",
         description: "Enjoy the beach and the beautiful view of Dois Irmãos mountain."
     },
@@ -160,7 +160,7 @@ const places = [
         name: "Theatro Municipal",
         region: "downtown",
         pace: ["relaxed", "lively"],
-        interest: ["culture"],
+        interest: ["culture", "history"],
         image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Theatro_Municipal_do_Rio_de_Janeiro%2C_fachada.jpg/330px-Theatro_Municipal_do_Rio_de_Janeiro%2C_fachada.jpg",
         description: "Enjoy music, ballet, and performances in a remarkable historic theater."
     },
@@ -184,7 +184,7 @@ const places = [
         name: "Grumari Beach",
         region: "west",
         pace: ["relaxed"],
-        interest: ["nature"],
+        interest: ["nature", "beaches"],
         image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Praia_de_Grumari_by_Diego_Baravelli_01.jpg/330px-Praia_de_Grumari_by_Diego_Baravelli_01.jpg",
         description: "Spend a relaxing day between the ocean and preserved natural landscapes."
     },
@@ -192,7 +192,7 @@ const places = [
         name: "Sítio Roberto Burle Marx",
         region: "west",
         pace: ["relaxed"],
-        interest: ["culture", "nature"],
+        interest: ["culture", "nature", "history"],
         image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/S%C3%ADtio_Roberto_Burle_Marx.jpg/330px-S%C3%ADtio_Roberto_Burle_Marx.jpg",
         description: "Discover tropical gardens, art, and the legacy of a renowned landscape architect."
     },
@@ -227,8 +227,9 @@ function displayPlaces(placesList) {
                 <div class="place-image">
                     <img src="${place.image}" alt="${place.name}" loading="lazy">
                 </div>
-                <h2>${place.name}</h2>
-                <p>${place.description}</p>
+               <p class="place-region">${place.region === "downtown" ? "Downtown" : `${place.region} Zone`}</p>
+<h2>${place.name}</h2>
+<p>${place.description}</p>
                 <button class="${favoriteClass}" value="${place.name}">
                     ${favoriteText}
                 </button>
@@ -248,6 +249,7 @@ function displayPlaces(placesList) {
 const pace = document.querySelector("#pace");
 const interest = document.querySelector("#interest");
 const region = document.querySelector("#region");
+const showFavorites = document.querySelector("#showFavorites");
 
 function filterPlaces() {
     let filteredPlaces = places;
@@ -267,17 +269,24 @@ function filterPlaces() {
             place.region === region.value);
     }
 
+    if (showFavorites.checked) {
+        filteredPlaces = filteredPlaces.filter(place =>
+            favorites.includes(place.name));
+    }
+
     displayPlaces(filteredPlaces);
 
     if (filteredPlaces.length === 0) {
-        placesContainer.innerHTML = `<p>Try a different combination.</p>`;
+        placesContainer.innerHTML = `<p>No places found. Try a different combination.</p>`;
     }
 }
 
-if (placesContainer && pace && interest && region) {
+if (placesContainer && pace && interest && region && showFavorites) {
     pace.addEventListener("change", filterPlaces);
     interest.addEventListener("change", filterPlaces);
     region.addEventListener("change", filterPlaces);
+    showFavorites.addEventListener("change", filterPlaces);
+
     filterPlaces();
 }
 

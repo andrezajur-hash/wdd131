@@ -194,6 +194,24 @@ nav a[aria-current="page"] {
     background-color: #f2f5f3;
     border-radius: 4px;
 }
+.filters .favorites-filter {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: var(--red);
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.favorites-filter input {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    accent-color: var(--red);
+    cursor: pointer;
+}
 
 .filters label {
     display: block;
@@ -347,6 +365,9 @@ footer a {
     font-weight: 500;
     line-height: 1.2;
     margin: 0 0 1rem;
+    .newsletter-content h1 span {
+    font-style: italic;
+}
 }
 
 #newsletter-form {
@@ -369,8 +390,8 @@ footer a {
 }
 
 #newsletter-form button {
-    background-color: var(--green);
-    color: var(--blue);
+    background-color: var(--blue);
+    color: var(--white);
     border: none;
     border-radius: 6px;
     padding: 1rem;
@@ -379,13 +400,12 @@ footer a {
     font-size: 1rem;
     font-weight: 500;
     cursor: pointer;
+    transition: background-color 0.4s ease;
 }
 
 #newsletter-form button:hover {
-    background-color: var(--blue);
-    color: var(--white);
+    background-color: var(--red);
 }
-
 .thank-you {
     text-align: center;
     align-content: center;
@@ -396,6 +416,9 @@ footer a {
     color: var(--blue);
     font-size: 3rem;
     font-weight: 500;
+    .newsletter-content h1 span {
+    font-style: italic;
+}
 }
 
 .thank-you .button {

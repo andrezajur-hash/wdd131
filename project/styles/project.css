@@ -194,6 +194,7 @@ nav a[aria-current="page"] {
     background-color: #f2f5f3;
     border-radius: 4px;
 }
+
 .filters .favorites-filter {
     grid-column: 1 / -1;
     display: flex;
@@ -349,8 +350,9 @@ footer a {
 .newsletter-image {
     display: block;
     width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
     border-radius: 4px;
 }
 
@@ -365,10 +367,12 @@ footer a {
     font-weight: 500;
     line-height: 1.2;
     margin: 0 0 1rem;
-    .newsletter-content h1 span {
+}
+
+.newsletter-content h1 span {
     font-style: italic;
 }
-}
+
 
 #newsletter-form {
     display: grid;
@@ -406,6 +410,7 @@ footer a {
 #newsletter-form button:hover {
     background-color: var(--red);
 }
+
 .thank-you {
     text-align: center;
     align-content: center;
@@ -416,9 +421,6 @@ footer a {
     color: var(--blue);
     font-size: 3rem;
     font-weight: 500;
-    .newsletter-content h1 span {
-    font-style: italic;
-}
 }
 
 .thank-you .button {
@@ -488,9 +490,28 @@ footer a {
 
     .newsletter-image {
         aspect-ratio: 3 / 4;
+        object-fit: cover;
     }
 
     .newsletter-content {
         padding: 2rem;
+    }
+}
+
+@media (max-width: 767px) {
+    .explore h1,
+    .newsletter-content h1,
+    .references h1 {
+        font-size: 2.5rem;
+    }
+
+    .filters {
+        padding: 1rem;
+        gap: 1rem;
+        margin-bottom: 2rem;
+    }
+
+    #places {
+        gap: 2.5rem;
     }
 }

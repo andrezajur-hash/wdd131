@@ -426,7 +426,38 @@ footer a {
     margin-top: 2rem;
 }
 
+.references {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 4rem;
+}
 
+.references h1 {
+    font-size: 3.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+    margin: 0 0 1rem;
+}
+
+.references section {
+    margin-top: 2.5rem;
+}
+
+.references h2 {
+    font-size: 2rem;
+    border-bottom: 1px solid var(--green);
+    padding-bottom: 0.5rem;
+}
+
+.references li {
+    font-size: 1rem;
+    margin-bottom: 0.8rem;
+    overflow-wrap: anywhere;
+}
+
+.references a {
+    color: var(--red);
+}
 
 
 @media (min-width: 768px) {

@@ -25,7 +25,7 @@ const places = [
         region: "south",
         pace: ["relaxed"],
         interest: ["culture", "nature", "history"],
-        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Courtyard_and_pool_of_the_Pal%C3%A1cio_do_Parque_Lage_below_Corcovado%2C_Rio_de_Janeiro.jpg/330px-Courtyard_and_pool_of_the_Pal%C3%A1cio_do_Parque_Lage_below_Corcovado%2C_Rio_de_Janeiro.jpg",
+        image: "images/places/place-1.webp",
         description: "Explore historic architecture and gardens at the foot of Corcovado."
     },
     {
@@ -33,15 +33,14 @@ const places = [
         region: "south",
         pace: ["relaxed"],
         interest: ["nature"],
-        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Chafariz_das_Musas_%28Jardim_Bot%C3%A2nico%2C_cidade_do_Rio_de_Janeiro%2C_Brasil%29_0.jpg/330px-Chafariz_das_Musas_%28Jardim_Bot%C3%A2nico%2C_cidade_do_Rio_de_Janeiro%2C_Brasil%29_0.jpg",
-        description: "Walk among tropical plants and impressive imperial palm trees."
+image: "images/places/place-2.webp",        description: "Walk among tropical plants and impressive imperial palm trees."
     },
     {
         name: "Arpoador",
         region: "south",
         pace: ["relaxed", "lively"],
         interest: ["nature", "beaches"],
-        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/P%C3%B4r-do-sol_no_Arpoador.JPG/330px-P%C3%B4r-do-sol_no_Arpoador.JPG",
+        image: "images/places/place-3.webp",
         description: "Enjoy the ocean breeze and watch the sunset from the rocks."
     },
     {
@@ -49,7 +48,7 @@ const places = [
         region: "south",
         pace: ["relaxed", "lively", "active"],
         interest: ["nature", "sports", "beaches"],
-        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Cal%C3%A7ad%C3%A3o_de_Copacabana.JPG/330px-Cal%C3%A7ad%C3%A3o_de_Copacabana.JPG",
+        image: "images/places/place-4.webp",
         description: "Walk or cycle along the iconic black-and-white beachfront promenade."
     },
     {
@@ -57,7 +56,7 @@ const places = [
         region: "south",
         pace: ["relaxed", "lively"],
         interest: ["food"],
-        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Mureta_da_Urca%2C_Rio_de_Janeiro.jpg/330px-Mureta_da_Urca%2C_Rio_de_Janeiro.jpg",
+        image: "images/places/place-5.webp",
         description: "Enjoy local snacks while admiring Guanabara Bay."
     },
     {
@@ -65,7 +64,7 @@ const places = [
         region: "downtown",
         pace: ["relaxed", "lively"],
         interest: ["food", "culture", "history"],
-        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Confeitaria_Colombo_by_Diego_Baravelli.jpg/330px-Confeitaria_Colombo_by_Diego_Baravelli.jpg",
+        image: "images/places/place-6.webp",
         description: "Discover traditional pastries in an elegant historic setting."
     },
     {
@@ -73,7 +72,7 @@ const places = [
         region: "downtown",
         pace: ["relaxed"],
         interest: ["culture", "history"],
-        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Interior_do_Real_Gabinete_Portugu%C3%AAs_de_Leitura.jpg/330px-Interior_do_Real_Gabinete_Portugu%C3%AAs_de_Leitura.jpg",
+        image: "images/places/place-7.webp",
         description: "Admire the architecture and remarkable collection of books."
     },
     {
@@ -81,7 +80,7 @@ const places = [
         region: "downtown",
         pace: ["lively", "active", "relaxed"],
         interest: ["culture", "sports", "history"],
-        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Boulevard_Ol%C3%ADmpico.jpg/330px-Boulevard_Ol%C3%ADmpico.jpg",
+        image: "images/places/place-8.webp",
         description: "Explore Rio's historic waterfront, public art, and cultural attractions."
     },
     {
@@ -89,7 +88,7 @@ const places = [
         region: "north",
         pace: ["relaxed", "active"],
         interest: ["nature", "culture", "sports", "history"],
-        image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Quinta_da_Boa_Vista_03.jpg/330px-Quinta_da_Boa_Vista_03.jpg",
+        image: "images/places/place-9.webp",
         description: "Relax among gardens, lakes, and historic landscapes."
     },
     {
@@ -97,7 +96,7 @@ const places = [
         region: "north",
         pace: ["relaxed", "lively", "active"],
         interest: ["nature", "sports"],
-        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Parque_Madureira.JPG/330px-Parque_Madureira.JPG",
+        image: "images/places/place-10.webp",
         description: "Enjoy outdoor activities and recreational spaces."
     },
     {
@@ -105,7 +104,7 @@ const places = [
         region: "west",
         pace: ["relaxed", "active"],
         interest: ["nature", "sports", "beaches"],
-        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Prainha%2C_Rio_de_Janeiro%2C_RJ%2C_Brazil.jpg/330px-Prainha%2C_Rio_de_Janeiro%2C_RJ%2C_Brazil.jpg",
+        image: "images/places/place-11.webp",
         description: "Discover a beach surrounded by mountains and Atlantic Forest."
     },
     {
@@ -113,7 +112,7 @@ const places = [
         region: "west",
         pace: ["relaxed"],
         interest: ["food"],
-        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Melhor_por_do_Sol_Rio_de_Janeiro.jpg/330px-Melhor_por_do_Sol_Rio_de_Janeiro.jpg",
+        image: "images/places/place-12.webp",
         description: "Discover local seafood and peaceful waterfront scenery."
     },
     {
@@ -121,7 +120,7 @@ const places = [
         region: "south",
         pace: ["relaxed", "active"],
         interest: ["nature", "sports"],
-        image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Aterro_do_Flamengo_Rio_de_Janeiro.jpg/330px-Aterro_do_Flamengo_Rio_de_Janeiro.jpg",
+        image: "images/places/place-13.webp",
         description: "Walk, cycle, and enjoy the open green spaces overlooking the bay."
     },
     {
@@ -129,7 +128,7 @@ const places = [
         region: "south",
         pace: ["relaxed", "lively"],
         interest: ["culture", "history"],
-        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Christ_the_Redeemer-%28Corcovado%29_front_view.jpg/330px-Christ_the_Redeemer-%28Corcovado%29_front_view.jpg",
+        image: "images/places/place-14.webp",
         description: "Experience panoramic views from one of Rio's most famous landmarks."
     },
     {
@@ -137,15 +136,14 @@ const places = [
         region: "south",
         pace: ["relaxed", "lively", "active"],
         interest: ["nature", "sports", "beaches"],
-        image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Ipanema_e_o_Morro_Dois_Irm%C3%A3os.JPG/330px-Ipanema_e_o_Morro_Dois_Irm%C3%A3os.JPG",
-        description: "Enjoy the beach and the beautiful view of Dois Irmãos mountain."
+image: "images/places/place-15.webp",        description: "Enjoy the beach and the beautiful view of Dois Irmãos mountain."
     },
     {
         name: "AquaRio",
         region: "downtown",
         pace: ["lively"],
         interest: ["culture"],
-        image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/AquaRio_-_Rio_de_Janeiro_Aquarium_%2834316713642%29.jpg/330px-AquaRio_-_Rio_de_Janeiro_Aquarium_%2834316713642%29.jpg",
+        image: "images/places/place-16.webp",
         description: "Discover marine life and explore underwater environments."
     },
     {
@@ -153,7 +151,7 @@ const places = [
         region: "downtown",
         pace: ["relaxed", "lively"],
         interest: ["culture"],
-        image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Museu_do_Amanh%C3%A3_rio.jpg/330px-Museu_do_Amanh%C3%A3_rio.jpg",
+        image: "images/places/place-17.webp",
         description: "Explore science, sustainability, and the possibilities of our future."
     },
     {
@@ -161,7 +159,7 @@ const places = [
         region: "downtown",
         pace: ["relaxed", "lively"],
         interest: ["culture", "history"],
-        image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Theatro_Municipal_do_Rio_de_Janeiro%2C_fachada.jpg/330px-Theatro_Municipal_do_Rio_de_Janeiro%2C_fachada.jpg",
+        image: "images/places/place-18.webp",
         description: "Enjoy music, ballet, and performances in a remarkable historic theater."
     },
     {
@@ -169,23 +167,22 @@ const places = [
         region: "north",
         pace: ["lively"],
         interest: ["nature"],
-        image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/RioBioParque-1.jpg/330px-RioBioParque-1.jpg",
+        image: "images/places/place-19.webp",
         description: "Discover wildlife and learn about animal conservation."
     },
-    {
+           {
         name: "Bosque da Barra",
         region: "west",
         pace: ["relaxed", "active"],
         interest: ["nature", "sports"],
-        image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Bosque_da_Barra_-_Rio_de_Janeiro.jpg/250px-Bosque_da_Barra_-_Rio_de_Janeiro.jpg",
-        description: "Enjoy peaceful walks and outdoor moments surrounded by nature."
+image: "images/places/place-20.webp",        description: "Escape the busy city streets and enjoy peaceful walks, green landscapes, and relaxing moments surrounded by nature."
     },
     {
         name: "Grumari Beach",
         region: "west",
         pace: ["relaxed"],
         interest: ["nature", "beaches"],
-        image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Praia_de_Grumari_by_Diego_Baravelli_01.jpg/330px-Praia_de_Grumari_by_Diego_Baravelli_01.jpg",
+        image: "images/places/place-21.webp",
         description: "Spend a relaxing day between the ocean and preserved natural landscapes."
     },
     {
@@ -193,7 +190,7 @@ const places = [
         region: "west",
         pace: ["relaxed"],
         interest: ["culture", "nature", "history"],
-        image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/S%C3%ADtio_Roberto_Burle_Marx.jpg/330px-S%C3%ADtio_Roberto_Burle_Marx.jpg",
+        image: "images/places/place-22.webp",
         description: "Discover tropical gardens, art, and the legacy of a renowned landscape architect."
     },
     {
@@ -201,8 +198,24 @@ const places = [
         region: "south",
         pace: ["relaxed", "active", "lively"],
         interest: ["nature", "sports"],
-        image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Lagoa_Rodrigo_de_Freitas%2C_Rio_de_Janeiro.jpg/330px-Lagoa_Rodrigo_de_Freitas%2C_Rio_de_Janeiro.jpg",
+        image: "images/places/place-23.webp",
         description: "Walk, cycle, or relax while enjoying beautiful mountain and waterfront views."
+    }
+        ,{
+        name: "Leme Promenade",
+        region: "south",
+        pace: ["relaxed", "active"],
+        interest: ["nature", "beaches", "culture", "sports"],
+        image: "images/places/place-24.webp",
+        description: "Enjoy a peaceful walk along the Leme waterfront, ocean views, and charming corners of Rio."
+    },
+    {
+        name: "Praia Vermelha",
+        region: "south",
+        pace: ["relaxed", "lively"],
+        interest: ["nature", "beaches"],
+        image: "images/places/place-25.webp",
+        description: "Enjoy a beach visit with views of Sugarloaf Mountain."
     }
 ];
 
@@ -211,9 +224,9 @@ const placesContainer = document.querySelector("#places");
 const favorites = JSON.parse(localStorage.getItem("rioFavorites")) || [];
 
 function displayPlaces(placesList) {
-    placesContainer.innerHTML = "";
+    let cardsHTML = "";
 
-    placesList.forEach(place => {
+    placesList.forEach((place, index) => {
         let favoriteText = `♡ Save favorite`;
         let favoriteClass = `favorite`;
 
@@ -222,20 +235,24 @@ function displayPlaces(placesList) {
             favoriteClass = `favorite saved`;
         }
 
-        placesContainer.innerHTML += `
+        cardsHTML += `
             <section class="place-card">
                 <div class="place-image">
-                    <img src="${place.image}" alt="${place.name}" loading="lazy">
+                    <img src="${place.image}" alt="${place.name}"
+                        loading="${index < 3 ? 'eager' : 'lazy'}"
+                        fetchpriority="${index === 0 ? 'high' : 'auto'}">
                 </div>
-               <p class="place-region">${place.region === "downtown" ? "Downtown" : `${place.region} Zone`}</p>
-<h2>${place.name}</h2>
-<p>${place.description}</p>
+                <p class="place-region">${place.region === "downtown" ? "Downtown" : `${place.region} Zone`}</p>
+                <h2>${place.name}</h2>
+                <p>${place.description}</p>
                 <button class="${favoriteClass}" value="${place.name}">
                     ${favoriteText}
                 </button>
             </section>
         `;
     });
+
+    placesContainer.innerHTML = cardsHTML;
 
     const favoriteButtons = document.querySelectorAll(".favorite");
 
@@ -303,3 +320,4 @@ function toggleFavorite(placeName) {
 
     filterPlaces();
 }
+
